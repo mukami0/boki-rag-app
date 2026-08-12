@@ -21,3 +21,10 @@ streamlit>=1.50.0
 
 # Utilities
 python-dotenv==1.1.0
+
+# Evaluation
+ragas>=0.4.0
+datasets>=2.14.0
+sentence-transformers>=5.0.0
+langchain-huggingface>=0.3.0
+eval_type_backport>=0.4.0  # Python 3.9 compatibility for ragas

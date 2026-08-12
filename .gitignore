@@ -41,3 +41,5 @@ Thumbs.db
 .idea/
 *.swp
 *.swo
+data/eval_dataset.json
+src/rag_backup.py
