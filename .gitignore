@@ -43,3 +43,5 @@ Thumbs.db
 *.swo
 data/eval_dataset.json
 src/rag_backup.py
+results/*.json
+src/rag_before_day2.py
